@@ -194,6 +194,9 @@ Used: 1.3 Vai ai DatiOpen da home
   <li><strong>Evidenziazione dei raggruppamenti dei dati e dei correlati corrispondenti</strong></li>
   <li><strong>Aggiunti di elementi correlati (Faq, altri dati, ecc..)</strong></li>
 </ul>
-![IF 10. Dati Open](https://www.primary.app/app/release/getImage/image/4353_5eda1d2e673b18.78547475.png/ext/5ed7c1bbc5750 "Dati Open")
+
+![](https://www.primary.app/app/release/getImage/image/4353_5eda1d2e673b18.78547475.png/ext/5ed7c1bbc5750)
+
+![IF 10. Dati Open](![](https://www.primary.app/app/release/getImage/image/4353_5eda1d2e673b18.78547475.png/ext/5ed7c1bbc5750 "Dati Open"))
 
 Used: 1.3 Vai ai DatiOpen da home
